@@ -1,0 +1,288 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1B2C3D400000000000000C8 /* OpenGlassesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000064 /* OpenGlassesApp.swift */; };
+		A1B2C3D400000000000000C9 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000065 /* Models.swift */; };
+		A1B2C3D400000000000000CA /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000066 /* KeychainStore.swift */; };
+		A1B2C3D400000000000000CB /* LocalMediaStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000067 /* LocalMediaStore.swift */; };
+		A1B2C3D400000000000000CC /* FlowLiteBLEManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000068 /* FlowLiteBLEManager.swift */; };
+		A1B2C3D400000000000000CD /* VoiceEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000069 /* VoiceEngine.swift */; };
+		A1B2C3D400000000000000CE /* AntigravityBridgeClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000006A /* AntigravityBridgeClient.swift */; };
+		A1B2C3D400000000000000D9 /* DirectAIProviderClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000079 /* DirectAIProviderClient.swift */; };
+		A1B2C3D400000000000000DA /* ProUnlockStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000007A /* ProUnlockStore.swift */; };
+		A1B2C3D400000000000000CF /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4000000000000006B /* ContentView.swift */; };
+		A1B2C3D40000000000000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000010 /* Assets.xcassets */; };
+		A1B2C3D4000000000000001A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D40000000000000019 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A1B2C3D40000000000000064 /* OpenGlassesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OpenGlassesApp.swift"; sourceTree = "<group>"; };
+		A1B2C3D40000000000000065 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models.swift"; sourceTree = "<group>"; };
+		A1B2C3D40000000000000066 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "KeychainStore.swift"; sourceTree = "<group>"; };
+		A1B2C3D40000000000000067 /* LocalMediaStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocalMediaStore.swift"; sourceTree = "<group>"; };
+		A1B2C3D40000000000000068 /* FlowLiteBLEManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FlowLiteBLEManager.swift"; sourceTree = "<group>"; };
+		A1B2C3D40000000000000069 /* VoiceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "VoiceEngine.swift"; sourceTree = "<group>"; };
+		A1B2C3D4000000000000006A /* AntigravityBridgeClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AntigravityBridgeClient.swift"; sourceTree = "<group>"; };
+		A1B2C3D40000000000000079 /* DirectAIProviderClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DirectAIProviderClient.swift"; sourceTree = "<group>"; };
+		A1B2C3D4000000000000007A /* ProUnlockStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProUnlockStore.swift"; sourceTree = "<group>"; };
+		A1B2C3D4000000000000006B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		A1B2C3D40000000000000010 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3D40000000000000012 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1B2C3D40000000000000005 /* OpenGlasses.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OpenGlasses.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D40000000000000019 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D40000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A1B2C3D40000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000003 /* OpenGlasses */,
+				A1B2C3D40000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000003 /* OpenGlasses */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000064 /* OpenGlassesApp.swift */,
+				A1B2C3D40000000000000065 /* Models.swift */,
+				A1B2C3D40000000000000066 /* KeychainStore.swift */,
+				A1B2C3D40000000000000067 /* LocalMediaStore.swift */,
+				A1B2C3D40000000000000068 /* FlowLiteBLEManager.swift */,
+				A1B2C3D40000000000000069 /* VoiceEngine.swift */,
+				A1B2C3D4000000000000006A /* AntigravityBridgeClient.swift */,
+				A1B2C3D40000000000000079 /* DirectAIProviderClient.swift */,
+				A1B2C3D4000000000000007A /* ProUnlockStore.swift */,
+				A1B2C3D4000000000000006B /* ContentView.swift */,
+				A1B2C3D40000000000000010 /* Assets.xcassets */,
+				A1B2C3D40000000000000012 /* Info.plist */,
+				A1B2C3D40000000000000019 /* PrivacyInfo.xcprivacy */,
+			);
+			path = OpenGlasses;
+			sourceTree = "<group>";
+		};
+		A1B2C3D40000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D40000000000000005 /* OpenGlasses.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A1B2C3D40000000000000006 /* OpenGlasses */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4000000000000000D /* Build configuration list for PBXNativeTarget "OpenGlasses" */;
+			buildPhases = (
+				A1B2C3D40000000000000007 /* Sources */,
+				A1B2C3D40000000000000008 /* Frameworks */,
+				A1B2C3D40000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OpenGlasses;
+			productName = OpenGlasses;
+			productReference = A1B2C3D40000000000000005 /* OpenGlasses.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1B2C3D40000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A1B2C3D40000000000000006 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A1B2C3D4000000000000000A /* Build configuration list for PBXProject "OpenGlasses" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A1B2C3D40000000000000002;
+			productRefGroup = A1B2C3D40000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B2C3D40000000000000006 /* OpenGlasses */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D40000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D40000000000000011 /* Assets.xcassets in Resources */,
+				A1B2C3D4000000000000001A /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D40000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D400000000000000C8 /* OpenGlassesApp.swift in Sources */,
+				A1B2C3D400000000000000C9 /* Models.swift in Sources */,
+				A1B2C3D400000000000000CA /* KeychainStore.swift in Sources */,
+				A1B2C3D400000000000000CB /* LocalMediaStore.swift in Sources */,
+				A1B2C3D400000000000000CC /* FlowLiteBLEManager.swift in Sources */,
+				A1B2C3D400000000000000CD /* VoiceEngine.swift in Sources */,
+				A1B2C3D400000000000000CE /* AntigravityBridgeClient.swift in Sources */,
+				A1B2C3D400000000000000D9 /* DirectAIProviderClient.swift in Sources */,
+				A1B2C3D400000000000000DA /* ProUnlockStore.swift in Sources */,
+				A1B2C3D400000000000000CF /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1B2C3D4000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A1B2C3D4000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1B2C3D4000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OpenGlasses/OpenGlasses.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 15;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenGlasses/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.openglasses;
+				PRODUCT_NAME = OpenGlasses;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A1B2C3D4000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = OpenGlasses/OpenGlasses.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 15;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OpenGlasses/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.openglasses;
+				PRODUCT_NAME = OpenGlasses;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1B2C3D4000000000000000A /* Build configuration list for PBXProject "OpenGlasses" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4000000000000000B /* Debug */,
+				A1B2C3D4000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4000000000000000D /* Build configuration list for PBXNativeTarget "OpenGlasses" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4000000000000000E /* Debug */,
+				A1B2C3D4000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A1B2C3D40000000000000001 /* Project object */;
+}

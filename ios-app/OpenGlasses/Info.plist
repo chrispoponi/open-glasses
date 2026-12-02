@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>PDG</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Open Smart Glasses connects directly to your smart glasses over Bluetooth to capture lens photos, start 1080p video, and read battery status.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Unlock Open Smart Glasses quickly using Face ID.</string>
+	<key>NSHotspotConfigurationUsageDescription</key>
+	<string>PDG temporarily joins your smart glasses Wi-Fi hotspot (Glass-01) to automatically download recorded 1080p videos and 8MP photos to your iPhone.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>PDG uses your local Wi-Fi network to download recorded videos directly from your smart glasses hotspot and optionally connect to your private Mac Antigravity bridge.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Capture hands-free voice prompts through your smart glasses or iPhone microphone for Antigravity AI.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Save captured PDG smart glasses photos and videos directly to your iPhone Photos library.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Import photos and videos from your iPhone Photos library to analyze with Antigravity AI.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Transcribe your voice prompts using iOS Speech Recognition before sending them to your private Mac Antigravity bridge.</string>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>bluetooth-central</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>

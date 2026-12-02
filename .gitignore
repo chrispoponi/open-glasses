@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.local
+__pycache__/
+*.pyc
+bridge/data/
+*.p8
+*.ipa
+*.xcarchive
+xcuserdata/
+DerivedData/
